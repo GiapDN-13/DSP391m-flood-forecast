@@ -1,8 +1,8 @@
 run_date,point,lat,lon,target_date,glofas_discharge,rain_forecast,temp_forecast,sea_level_max,horizon_days,alert_glofas,q_release_upstream,glofas_san_ho,lgbm_q,lgbm_san_ho,alert_lgbm,p_level1,canh_bao_level1,model_storm_ok
-2026-11-30,huong_kim_long,16.45,107.5,2026-11-30,798.83,15.6,23.2,1.23,0,binh_thuong,,798.83,,,,,,True
-2026-11-30,huong_kim_long,16.45,107.5,2026-12-01,608.54,2.7,24.3,1.22,1,binh_thuong,,608.54,380.11520677403547,380.11520677403547,binh_thuong,0.0,False,True
-2026-11-30,huong_kim_long,16.45,107.5,2026-12-02,293.44,3.5,24.8,1.13,2,binh_thuong,,293.44,187.20385344781923,187.20385344781923,binh_thuong,,,True
-2026-11-30,huong_kim_long,16.45,107.5,2026-12-03,127.23,16.8,23.9,1.14,3,binh_thuong,,127.23,148.5673248781586,148.5673248781586,binh_thuong,,,True
-2026-11-30,huong_kim_long,16.45,107.5,2026-12-04,82.37,3.5,24.5,1.14,4,binh_thuong,,82.37,,,,,,True
-2026-11-30,huong_kim_long,16.45,107.5,2026-12-05,91.04,0.0,24.1,1.06,5,binh_thuong,,91.04,,,,,,True
-2026-11-30,huong_kim_long,16.45,107.5,2026-12-06,72.45,1.2,26.0,1.02,6,binh_thuong,,72.45,,,,,,True
+2026-12-01,huong_kim_long,16.45,107.5,2026-12-01,232.88,2.8,24.3,1.2,0,binh_thuong,,232.88,,,,,,True
+2026-12-01,huong_kim_long,16.45,107.5,2026-12-02,144.21,3.9,24.4,1.13,1,binh_thuong,,144.21,113.52555314146507,113.52555314146507,binh_thuong,0.0,False,True
+2026-12-01,huong_kim_long,16.45,107.5,2026-12-03,88.95,19.0,23.6,1.13,2,binh_thuong,,88.95,77.13658652284163,77.13658652284163,binh_thuong,,,True
+2026-12-01,huong_kim_long,16.45,107.5,2026-12-04,71.44,3.8,24.1,1.15,3,binh_thuong,,71.44,75.70211881255625,75.70211881255625,binh_thuong,,,True
+2026-12-01,huong_kim_long,16.45,107.5,2026-12-05,151.41,0.0,24.7,1.07,4,binh_thuong,,151.41,,,,,,True
+2026-12-01,huong_kim_long,16.45,107.5,2026-12-06,105.91,0.0,26.2,1.01,5,binh_thuong,,105.91,,,,,,True
+2026-12-01,huong_kim_long,16.45,107.5,2026-12-07,47.75,0.6,26.6,0.96,6,binh_thuong,,47.75,,,,,,True
